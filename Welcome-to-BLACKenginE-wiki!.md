@@ -3,4 +3,4 @@
 ## Current version is 0.0.5 (see releases)
 
 ## Screenshots
-![](https://vk.com/jorgenpo?z=photo18700942_456239040%2Fwall18700942_549)
+![](https://drive.google.com/open?id=0B0qvUKVvlBz_eVMwc3I5bjlMN1U)
